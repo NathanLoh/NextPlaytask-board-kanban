@@ -1,6 +1,5 @@
 import React, { useState, useEffect } from 'react'
 import { DndContext, DragOverlay, closestCorners, PointerSensor, useSensor, useSensors } from '@dnd-kit/core'
-import { arrayMove } from '@dnd-kit/sortable'
 import { supabase } from './supabaseClient'
 import { KanbanColumn } from './KanbanColumn'
 import { TaskModal } from './TaskModal'
